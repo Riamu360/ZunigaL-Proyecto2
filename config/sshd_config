@@ -1,0 +1,40 @@
+# SSH Server Configuration (Kerberos + GSSAPI) for OpenSSH 9.6
+
+Port 22
+Protocol 2
+
+# Host keys
+HostKey /etc/ssh/ssh_host_rsa_key
+HostKey /etc/ssh/ssh_host_ecdsa_key
+HostKey /etc/ssh/ssh_host_ed25519_key
+
+# Logging
+SyslogFacility AUTH
+LogLevel INFO
+
+# Security
+PermitRootLogin no
+StrictModes yes
+LoginGraceTime 2m
+
+# Authentication
+PasswordAuthentication no
+PubkeyAuthentication yes
+ChallengeResponseAuthentication no
+
+# Kerberos + GSSAPI (compatible with OpenSSH 9.6)
+KerberosAuthentication yes
+KerberosOrLocalPasswd no
+KerberosTicketCleanup yes
+
+GSSAPIAuthentication yes
+GSSAPICleanupCredentials no
+GSSAPIStrictAcceptorCheck no
+GSSAPIKeyExchange yes
+
+# No DNS lookup on reverse
+UseDNS no
+
+AcceptEnv LANG LC_*
+
+Subsystem sftp /usr/lib/openssh/sftp-server

@@ -1,0 +1,35 @@
+dn: uid=lzuniga,ou=Computacion,ou=Estudiantes,dc=fis,dc=lzuniga,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: lzuniga
+cn: Liam
+sn: Zuniga
+givenName: Liam
+title: Estudiante de Ingenieria en Ciencias de la Computacion
+mail: liam.zuniga@epn.edu.ec
+employeeType: Estudiante
+employeeNumber: 2023001
+initials: CC2023001
+loginShell: /bin/bash
+uidNumber: 3002
+gidNumber: 1004
+homeDirectory: /home/lzuniga
+
+dn: uid=emafla,ou=Docentes,dc=fis,dc=lzuniga,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: emafla
+cn: Enrique
+sn: Mafla
+givenName: Enrique
+title: PhD
+mail: enrique.mafla@epn.edu.ec
+employeeType: Profesor
+employeeNumber: 100
+loginShell: /bin/bash
+uidNumber: 2002
+gidNumber: 1002
+homeDirectory: /home/emafla
+

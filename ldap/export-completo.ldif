@@ -1,0 +1,140 @@
+dn: dc=fis,dc=lzuniga,dc=com
+objectClass: dcObject
+objectClass: organization
+o: Facultad de Ingenieria en Sistemas
+dc: fis
+description: Facultad de Ingenieria en Sistemas - Universidad
+
+dn: ou=TI,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: TI
+description: Departamento de Tecnologias de Informacion
+
+dn: ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Grupos
+description: Grupos de usuarios del sistema
+
+dn: ou=Docentes,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Docentes
+description: Cuerpo Docente de la FIS
+
+dn: ou=Direccion,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Direccion
+description: Direccion y Administracion de la FIS
+
+dn: ou=Servidores,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Servidores
+description: Servidores de la facultad
+
+dn: ou=Estudiantes,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Estudiantes
+description: Estudiantes de la FIS
+
+dn: ou=Laboratorios,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Laboratorios
+description: Laboratorios de computo
+
+dn: ou=Administrativos,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Administrativos
+description: Personal Administrativo de la FIS
+
+dn: cn=decano,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: decano
+gidNumber: 1000
+description: Decano y Vicerrectoria
+
+dn: cn=soporte,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: soporte
+gidNumber: 1007
+description: Personal de soporte TI
+
+dn: cn=docentes,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: docentes
+gidNumber: 1002
+description: Profesores de la facultad
+
+dn: cn=software,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: software
+gidNumber: 1005
+description: Estudiantes de Software
+
+dn: cn=computacion,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: computacion
+gidNumber: 1004
+description: Estudiantes de Computacion
+
+dn: cn=estudiantes,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: estudiantes
+gidNumber: 1003
+description: Todos los estudiantes
+
+dn: cn=coordinadores,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: coordinadores
+gidNumber: 1001
+description: Coordinadores de carrera
+
+dn: cn=administracion,ou=Grupos,dc=fis,dc=lzuniga,dc=com
+objectClass: posixGroup
+cn: administracion
+gidNumber: 1006
+description: Personal administrativo
+
+dn: uid=emafla,ou=Docentes,dc=fis,dc=lzuniga,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: emafla
+cn: Enrique
+sn: Mafla
+givenName: Enrique
+title: PhD
+mail: enrique.mafla@epn.edu.ec
+employeeType: Profesor
+employeeNumber: 100
+loginShell: /bin/bash
+uidNumber: 2002
+gidNumber: 1002
+homeDirectory: /home/emafla
+
+dn: ou=Software,ou=Estudiantes,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Software
+description: Estudiantes de Ingenieria en Software
+
+dn: ou=Computacion,ou=Estudiantes,dc=fis,dc=lzuniga,dc=com
+objectClass: organizationalUnit
+ou: Computacion
+description: Estudiantes de Ingenieria en Ciencias de la Computacion
+
+dn: uid=lzuniga,ou=Computacion,ou=Estudiantes,dc=fis,dc=lzuniga,dc=com
+objectClass: inetOrgPerson
+objectClass: posixAccount
+objectClass: shadowAccount
+uid: lzuniga
+cn: Liam
+sn: Zuniga
+givenName: Liam
+title: Estudiante de Ingenieria en Ciencias de la Computacion
+mail: liam.zuniga@epn.edu.ec
+employeeType: Estudiante
+employeeNumber: 2023001
+initials: CC2023001
+loginShell: /bin/bash
+uidNumber: 3002
+gidNumber: 1004
+homeDirectory: /home/lzuniga
+
